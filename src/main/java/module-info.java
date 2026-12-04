@@ -18,10 +18,10 @@
 module io.github.astrapisixtynine.resourcebundle.core
 {
 	requires static lombok;
-	requires file.worker;
+	requires io.github.astrapisixtynine.file.worker;
 	requires org.apache.commons.io;
 	requires io.github.astrapisixtynine.silly.collection;
-	requires silly.io.main;
+	requires io.github.astrapisixtynine.silly.io;
 	requires io.github.astrapisixtynine.throwable;
 	requires io.github.astrapisixtynine.jobj.core;
 
