@@ -151,12 +151,10 @@ public class KeyValueLists implements Serializable
 	{
 		final int prime = 59;
 		int hash = 1;
-		hash = hash * prime
-			+ (this.getDuplicateMap() == null ? 43 : this.getDuplicateMap().hashCode());
-		hash = hash * prime
-			+ (this.getDuplicateValueMap() == null ? 43 : this.getDuplicateValueMap().hashCode());
-		hash = hash * prime + (this.getKeys() == null ? 43 : this.getKeys().hashCode());
-		hash = hash * prime + (this.getValues() == null ? 43 : this.getValues().hashCode());
+		hash = hash * prime + this.getDuplicateMap().hashCode();
+		hash = hash * prime + this.getDuplicateValueMap().hashCode();
+		hash = hash * prime + this.getKeys().hashCode();
+		hash = hash * prime + this.getValues().hashCode();
 		return hash;
 	}
 
