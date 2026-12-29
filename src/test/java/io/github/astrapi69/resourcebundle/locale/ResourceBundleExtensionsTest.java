@@ -36,6 +36,7 @@ import java.util.ResourceBundle;
 
 import org.meanbean.test.BeanTestException;
 import org.meanbean.test.BeanTester;
+import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 import io.github.astrapi69.collection.array.ArrayFactory;
@@ -203,6 +204,45 @@ public class ResourceBundleExtensionsTest
 			"default value of com.example.gui.prop.with.params.label", parameters);
 		expected = "default value of com.example.gui.prop.with.params.label";
 		assertEquals(expected, actual);
+	}
+
+	/**
+	 * What a missing key answers for each kind of default
+	 *
+	 * @return the name of the case, the default and the expected answer
+	 */
+	@DataProvider
+	public Object[][] defaultsOfAMissingKey()
+	{
+		return new Object[][] { { "a text", "the default", "the default" },
+				{ "a blank text", " ", " " }, { "an empty text", "", "" },
+				{ "no default", null, "Warning:!!!Missing key is 'foo.bar'!!!" } };
+	}
+
+	/**
+	 * A missing key returns the default the caller passed, an empty one included: an optional text
+	 * nobody translated is no text, not a warning sentence in the caller's window. The warning is
+	 * for a caller that names no default (#60)
+	 *
+	 * @param defaultKind
+	 *            the name of the case
+	 * @param defaultValue
+	 *            the default the caller passes
+	 * @param expected
+	 *            the expected answer
+	 */
+	@Test(dataProvider = "defaultsOfAMissingKey")
+	public void testGetStringQuietlyReturnsTheDefaultOfAMissingKey(final String defaultKind,
+		final String defaultValue, final String expected)
+	{
+		ResourceBundle resourceBundle = ResourceBundleResolver.getBundle("test", Locale.UK);
+
+		assertEquals(defaultKind, expected,
+			ResourceBundleExtensions.getStringQuietly(resourceBundle, "foo.bar", defaultValue));
+		assertEquals(defaultKind + ", with a parameter", expected, ResourceBundleExtensions
+			.getStringQuietly(resourceBundle, "foo.bar", defaultValue, "parameter"));
+		assertEquals(defaultKind + ", by base name", expected, ResourceBundleExtensions
+			.getStringQuietly("test", Locale.UK, "foo.bar", defaultValue, "parameter"));
 	}
 
 	/**

@@ -77,7 +77,8 @@ public final class ResourceBundleExtensions
 	 *            the properties key
 	 * @param parameters
 	 *            the parameters
-	 * @return the {@link String} value from the given key
+	 * @return the {@link String} value from the given key, or a warning text that names the key if
+	 *         it is missing
 	 */
 	public static String getStringQuietly(final ResourceBundle resourceBundle, final String key,
 		final Object... parameters)
@@ -112,8 +113,9 @@ public final class ResourceBundleExtensions
 	 * @param key
 	 *            the properties key
 	 * @param defaultValue
-	 *            the default value
-	 * @return the {@link String} value from the given key
+	 *            the default value, may be empty
+	 * @return the {@link String} value from the given key; for a missing key the default value as
+	 *         it is, or a warning text that names the key if the default value is null
 	 */
 	public static String getStringQuietly(final ResourceBundle resourceBundle, final String key,
 		final String defaultValue)
@@ -172,10 +174,11 @@ public final class ResourceBundleExtensions
 	 * @param key
 	 *            the properties key
 	 * @param defaultValue
-	 *            the default value
+	 *            the default value, may be empty
 	 * @param parameters
 	 *            the parameters
-	 * @return the {@link String} value from the given key
+	 * @return the {@link String} value from the given key; for a missing key the default value as
+	 *         it is, or a warning text that names the key if the default value is null
 	 */
 	public static String getStringQuietly(final @NonNull ResourceBundle resourceBundle,
 		final String key, final String defaultValue, final Object... parameters)
@@ -188,12 +191,11 @@ public final class ResourceBundleExtensions
 		}
 		catch (final MissingResourceException e)
 		{
-			final String warnMessage = "Warning:!!!Missing key is '" + key + "'!!!";
-			if (defaultValue != null && !defaultValue.isEmpty())
+			if (defaultValue != null)
 			{
 				return defaultValue;
 			}
-			return warnMessage;
+			return "Warning:!!!Missing key is '" + key + "'!!!";
 		}
 		return value;
 	}
@@ -236,10 +238,11 @@ public final class ResourceBundleExtensions
 	 * @param key
 	 *            the properties key
 	 * @param defaultValue
-	 *            the default value
+	 *            the default value, may be empty
 	 * @param parameters
 	 *            the parameters
-	 * @return the {@link String} value from the given key
+	 * @return the {@link String} value from the given key; for a missing key the default value as
+	 *         it is, or a warning text that names the key if the default value is null
 	 */
 	public static String getStringQuietly(final String baseName, final @NonNull Locale locale,
 		final String key, final String defaultValue, final Object... parameters)

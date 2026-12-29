@@ -20,6 +20,9 @@ CHANGED:
 FIXED:
 
 - the Javadoc jar no longer depends on the language of the machine that builds it (#58)
+- `ResourceBundleExtensions.getStringQuietly` returns an empty default for a missing key, not the warning
+  text `Warning:!!!Missing key is '<key>'!!!`. For a caller this means: `""` as the default shows nothing;
+  whoever wants the warning passes `null` or no default (#60)
 
 
 Version 6.1
