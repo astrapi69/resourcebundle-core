@@ -50,4 +50,12 @@ public final class Umlaute
 
 	/** The Constant UE. */
 	public static final char UE = '\u00DC';
+
+	/**
+	 * Instantiates a new {@link Umlaute}
+	 */
+	public Umlaute()
+	{
+	}
+
 }

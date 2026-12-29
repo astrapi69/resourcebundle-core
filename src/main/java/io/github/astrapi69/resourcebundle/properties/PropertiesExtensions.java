@@ -36,6 +36,14 @@ import io.github.astrapi69.io.StringOutputStream;
  */
 public class PropertiesExtensions
 {
+
+	/**
+	 * Instantiates a new {@link PropertiesExtensions}
+	 */
+	public PropertiesExtensions()
+	{
+	}
+
 	/**
 	 * Converts the given {@link Properties} object to a {@link String} object
 	 * 

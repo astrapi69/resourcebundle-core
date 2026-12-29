@@ -35,6 +35,13 @@ public class UnusedKeysSearchFilter
 {
 
 	/**
+	 * Instantiates a new {@link UnusedKeysSearchFilter}
+	 */
+	public UnusedKeysSearchFilter()
+	{
+	}
+
+	/**
 	 * {@inheritDoc}
 	 */
 	@Override

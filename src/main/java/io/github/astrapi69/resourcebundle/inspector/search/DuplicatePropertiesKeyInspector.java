@@ -45,7 +45,11 @@ import lombok.Getter;
  */
 public class DuplicatePropertiesKeyInspector
 {
-	/** The result. */
+	/**
+	 * The result.
+	 *
+	 * @return the result
+	 */
 	@Getter
 	private final KeyValueLists result;
 

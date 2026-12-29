@@ -41,7 +41,11 @@ public enum PropertiesFileTypeExtensions
 	/** The file type with the extension '.properties.xml'. */
 	XML(".properties.xml");
 
-	/** The properties file extension. */
+	/**
+	 * The properties file extension.
+	 *
+	 * @return the properties file extension
+	 */
 	@Getter
 	private final String propertiesFileExtension;
 

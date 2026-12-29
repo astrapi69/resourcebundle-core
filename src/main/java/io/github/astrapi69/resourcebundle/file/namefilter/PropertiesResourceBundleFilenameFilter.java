@@ -36,7 +36,11 @@ import lombok.Getter;
 public class PropertiesResourceBundleFilenameFilter implements FilenameFilter
 {
 
-	/** The bundlename. */
+	/**
+	 * The bundlename.
+	 *
+	 * @return the bundlename
+	 */
 	@Getter
 	private final String bundlename;
 

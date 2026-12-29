@@ -50,16 +50,26 @@ import lombok.NonNull;
 public class PropertiesListResolver
 {
 
-	/** The default locale. */
+	/**
+	 * The default locale.
+	 *
+	 * @return the default locale
+	 */
 	private final Locale defaultLocale;
 
 	/**
 	 * The properties list with {@linkplain Map.Entry} objects with the properties file as key and
 	 * its locale as value.
+	 *
+	 * @return the properties list
 	 */
 	private final List<Map.Entry<File, Locale>> propertiesList = new ArrayList<>();
 
-	/** The root dir. */
+	/**
+	 * The root dir.
+	 *
+	 * @return the root dir
+	 */
 	private final File rootDir;
 
 	/**

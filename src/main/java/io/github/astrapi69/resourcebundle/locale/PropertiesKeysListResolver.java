@@ -45,13 +45,25 @@ import lombok.Getter;
 public abstract class PropertiesKeysListResolver<T>
 {
 
-	/** The values. */
+	/**
+	 * The values.
+	 *
+	 * @return the values
+	 */
 	@Getter
 	private final List<T> values;
-	/** The properties key prefix. */
+	/**
+	 * The properties key prefix.
+	 *
+	 * @return the properties key prefix
+	 */
 	@Getter
 	private final String propertiesKeyPrefix;
-	/** The properties key suffix. */
+	/**
+	 * The properties key suffix.
+	 *
+	 * @return the properties key suffix
+	 */
 	@Getter
 	private final String propertiesKeySuffix;
 

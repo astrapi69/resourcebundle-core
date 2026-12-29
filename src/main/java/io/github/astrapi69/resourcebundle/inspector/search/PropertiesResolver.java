@@ -45,11 +45,19 @@ import lombok.Getter;
 public class PropertiesResolver
 {
 
-	/** The properties file as key and the locale string code as value. */
+	/**
+	 * The properties file as key and the locale string code as value.
+	 *
+	 * @return the properties file as key and the locale string code as value
+	 */
 	@Getter
 	private final Map<File, String> propertiesToLocale = new HashMap<>();
 
-	/** The root dir. */
+	/**
+	 * The root dir.
+	 *
+	 * @return the root dir
+	 */
 	@Getter
 	private final File rootDir;
 

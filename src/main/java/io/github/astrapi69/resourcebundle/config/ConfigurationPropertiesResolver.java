@@ -63,34 +63,48 @@ public class ConfigurationPropertiesResolver implements Serializable
 
 	/**
 	 * The default http port.
+	 *
+	 * @return the default http port
 	 */
 	@Getter
 	private final int defaultHttpPort;
 
 	/**
 	 * The default https port.
+	 *
+	 * @return the default https port
 	 */
 	@Getter
 	private final int defaultHttpsPort;
 
 	/**
 	 * The http port.
+	 *
+	 * @return the http port
 	 */
 	@Getter
 	private final int httpPort;
 
 	/**
 	 * The https port.
+	 *
+	 * @return the https port
 	 */
 	@Getter
 	private final int httpsPort;
 
-	/** The configuration properties. */
+	/**
+	 * The configuration properties.
+	 *
+	 * @return the configuration properties
+	 */
 	@Getter
 	private final Properties properties;
 
 	/**
 	 * The properties filename.
+	 *
+	 * @return the properties filename
 	 */
 	@Getter
 	private final String propertiesFilename;
