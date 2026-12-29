@@ -8,16 +8,13 @@ gradle-plugin-nmcp-version = "1.6.2"
 gradle-plugin-spotless-version = "8.12.0"
 gradle-plugin-version-catalog-update-version = "1.1.2"
 gradle-plugin-versions-version = "0.67.0"
-gson-extensions-version = "4.2"
 jobj-contract-verifier-version = "5.2"
 jobj-core-version = "10.0"
-json-extensions-version = "4.0"
 lombok-version = "1.18.48"
 meanbean-factories-version = "3.1"
 meanbean-version = "2.0.3"
 silly-collection-version = "30.0"
 silly-io-version = "5.0"
-snakeyaml-version = "2.7"
 test-object-version = "9.1"
 testng-version = "7.12.0"
 throwable-version = "3"
@@ -25,16 +22,13 @@ throwable-version = "3"
 [libraries]
 commons-io = { module = "commons-io:commons-io", version.ref = "commons-io-version" }
 file-worker = { module = "io.github.astrapi69:file-worker", version.ref = "file-worker-version" }
-gson-extensions = { module = "io.github.astrapi69:gson-extensions", version.ref = "gson-extensions-version" }
 jobj-contract-verifier = { module = "io.github.astrapi69:jobj-contract-verifier", version.ref = "jobj-contract-verifier-version" }
 jobj-core = { module = "io.github.astrapi69:jobj-core", version.ref = "jobj-core-version" }
-json-extensions = { module = "io.github.astrapi69:json-extensions", version.ref = "json-extensions-version" }
 lombok = { module = "org.projectlombok:lombok", version.ref = "lombok-version" }
 meanbean = { module = "org.meanbean:meanbean", version.ref = "meanbean-version" }
 meanbean-factories = { module = "io.github.astrapi69:meanbean-factories", version.ref = "meanbean-factories-version" }
 silly-collection = { module = "io.github.astrapi69:silly-collection", version.ref = "silly-collection-version" }
 silly-io = { module = "io.github.astrapi69:silly-io", version.ref = "silly-io-version" }
-snakeyaml = { module = "org.yaml:snakeyaml", version.ref = "snakeyaml-version" }
 test-object = { module = "io.github.astrapi69:test-object", version.ref = "test-object-version" }
 testng = { module = "org.testng:testng", version.ref = "testng-version" }
 throwable = { module = "io.github.astrapi69:throwable", version.ref = "throwable-version" }

@@ -17,6 +17,12 @@ CHANGED:
   `UnusedKeysSearchResult`) are written out now; their public and protected members, texts, hash values and
   serialized form are the same (#58)
 
+REMOVED:
+
+- the dependencies gson-extensions, json-extensions and snakeyaml, which no class of this library used. A
+  consumer that uses one of them without declaring it has to declare it now, gson-extensions among them for
+  the conversion between JSON and properties (#34)
+
 FIXED:
 
 - the Javadoc jar no longer depends on the language of the machine that builds it (#58)

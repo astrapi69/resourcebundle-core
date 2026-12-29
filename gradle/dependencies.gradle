@@ -6,14 +6,11 @@ dependencies {
     testAnnotationProcessor libs.lombok
 
     implementation libs.commons.io
-    implementation libs.snakeyaml
     implementation libs.jobj.core
     implementation libs.silly.io
     implementation libs.silly.collection
     implementation libs.file.worker
     implementation libs.throwable
-    implementation libs.json.extensions
-    implementation libs.gson.extensions
     // Note: use of bundles...
     testImplementation libs.bundles.unit.testing
 }
