@@ -50,11 +50,15 @@ public enum PropertiesKeySeperator
 
 	/**
 	 * The separator character
+	 *
+	 * @return the separator character
 	 */
 	char separator;
 
 	/**
 	 * The flag if the character shell be escaped for regex
+	 *
+	 * @return true if the character shell be escaped for regex
 	 */
 	boolean escape;
 

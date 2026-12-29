@@ -52,7 +52,11 @@ public class PropertiesLineReader
 	/** The input stream. */
 	private InputStream inputStream;
 
-	/** The line buffer. */
+	/**
+	 * The line buffer.
+	 *
+	 * @return the line buffer
+	 */
 	@Getter
 	private char[] lineBuffer = new char[1024];
 

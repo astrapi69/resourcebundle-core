@@ -40,7 +40,7 @@ public final class Locales implements Serializable
 
 	/** Useful constant for the hellenic language. */
 	public static final Locale HELLENIC = new Locale("el", "GR");
-	/** Useful constant for the greek language. */
+	/** Useful constant for the russian language. */
 	public static final Locale RUSSIAN = new Locale("ru");
 	/** Useful constant for the german language in variant schwaebisch. */
 	public static final Locale SCHWAEBISCH = new Locale("de", "DE", "schw");
@@ -48,5 +48,12 @@ public final class Locales implements Serializable
 	 * The serialVersionUID.
 	 */
 	private static final long serialVersionUID = 1L;
+
+	/**
+	 * Instantiates a new {@link Locales}
+	 */
+	public Locales()
+	{
+	}
 
 }

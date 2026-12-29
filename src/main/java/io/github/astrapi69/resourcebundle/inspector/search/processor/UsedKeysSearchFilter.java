@@ -41,6 +41,13 @@ public class UsedKeysSearchFilter implements FilterProcessor<KeySearchBean, Used
 {
 
 	/**
+	 * Instantiates a new {@link UsedKeysSearchFilter}
+	 */
+	public UsedKeysSearchFilter()
+	{
+	}
+
+	/**
 	 * {@inheritDoc}
 	 */
 	@Override
