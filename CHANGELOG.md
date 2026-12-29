@@ -1,15 +1,25 @@
 ## Change log
 ----------------------
 
-Version 6.2-SNAPSHOT
+Version 7.0-SNAPSHOT
 -------------
 
 CHANGED:
 
+- the library needs JDK 25 now, 6.1 needed 17
 - the jar no longer contains `test.properties`, `test_en_GB.properties` and `test_de_DE.properties`.
   They are the tests' bundles and sat in `src/main/resources`, so every consumer had a bundle named
   `test` on its classpath; they are in `src/test/resources` now. No consumer under astrapi69 reads
   them, checked in the issue (#28)
+- every public member carries its Javadoc, and a Javadoc error or warning breaks the build: 104 members had
+  none or an incomplete one, among them everything Lombok generated for the six model classes. These six
+  (`BundleKey`, `ResourceBundleKey`, `KeyValueLists`, `KeySearchBean`, `UsedKeysSearchResult`,
+  `UnusedKeysSearchResult`) are written out now; their public and protected members, texts, hash values and
+  serialized form are the same (#58)
+
+FIXED:
+
+- the Javadoc jar no longer depends on the language of the machine that builds it (#58)
 
 
 Version 6.1

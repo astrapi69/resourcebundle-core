@@ -8,15 +8,24 @@ task sourcesJar(type: Jar) {
 task javadocJar(type: Jar) {
     from javadoc
     archiveClassifier.set("javadoc")
-    javadoc.properties.failOnError = true
 }
 
+// An error and a warning both break the build, instead of ending up in the published -javadoc.jar (#58):
+// -Werror turns each warning into an error, failOnError lets that error fail the task, and check depends on
+// javadoc, so that ./gradlew build and CI run it. A count of warnings by a text search depends on the tool's
+// language; failing on them does not
 javadoc {
-    failOnError = false
-    if (JavaVersion.current().isJava9Compatible()) {
-        options.addBooleanOption("html5", true)
-    }
+    failOnError = true
+    options.encoding = "UTF-8"
+    options.addBooleanOption("Werror", true)
+    options.addBooleanOption("html5", true)
+    // The pages take their own words from the locale of the javadoc JVM, so the same commit gave another
+    // -javadoc.jar on a German machine. -locale alone is not enough, so the JVM's locale is pinned as well
+    options.locale = "en"
+    options.jFlags("-Duser.language=en", "-Duser.country=US")
 }
+
+check.dependsOn javadoc
 
 publishing {
     publications {
