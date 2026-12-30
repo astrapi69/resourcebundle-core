@@ -6,6 +6,9 @@ Version 7.0-SNAPSHOT
 
 CHANGED:
 
+- update of gradle to new version 9.9.4
+- update of gradle plugins: grgit to version 5.3.4, version-catalog-update to 1.1.3; versions keeps its version 0.67.0 under its new id
+  'io.github.ben-manes.versions'
 - the library needs JDK 25 now, 6.1 needed 17
 - the jar no longer contains `test.properties`, `test_en_GB.properties` and `test_de_DE.properties`.
   They are the tests' bundles and sat in `src/main/resources`, so every consumer had a bundle named
