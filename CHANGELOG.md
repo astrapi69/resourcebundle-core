@@ -19,6 +19,7 @@ CHANGED:
   (`BundleKey`, `ResourceBundleKey`, `KeyValueLists`, `KeySearchBean`, `UsedKeysSearchResult`,
   `UnusedKeysSearchResult`) are written out now; their public and protected members, texts, hash values and
   serialized form are the same (#58)
+- the javadoc jar holds no web fonts any more, which made it about 4 MB larger; the pages use the fonts of the system
 
 REMOVED:
 
